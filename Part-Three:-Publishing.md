@@ -30,7 +30,7 @@ In the left-hand sidebar, click **Source Control**. Type in the message box a de
 Note: It's good practice to write out every single change you made. You'll see a list of your changes below the box; use that to your advantage when writing your messsage.
 
 Once you're ready to publish, click **Commit**.\
-A pop-up will open; confirm that you want to add all of your changes.\
-Another pop-up will open; confirm you want to sync with the repository.
+A pop-up will open; confirm that you want to include all changes.\
+Finally, confirm you want to sync your commit with the repository.
 
-If all went well, the server is now automatically rebuilding the website for you!
+If all went well, your changes will be live!
