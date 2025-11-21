@@ -25,7 +25,7 @@ It's extremely important that you keep up-to-date with everyone else's changes. 
 
 ## When you're ready to publish
 
-In the left-hand sidebar, click **Source Control**. Type in the message box a description of all your changes.
+In the left-hand sidebar, click **Source Control**. Type in the message box a description of your changes.
 
 Note: It's good practice to write out every single change you made. You'll see a list of your changes below the box; use that to your advantage when writing your messsage.
 
