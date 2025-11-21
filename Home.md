@@ -1,3 +1,3 @@
-### [Part One: Preparing](./Part-One:-Preparing)
-### [Part Two: Editing](./Part-Two:-Editing)
-### [Part Three: Publishing](./Part-Three:-Publishing)
+### [1. Preparing](./1.-Preparing)
+### [2. Editing](./2.-Editing.md)
+### [3. Publishing](./3.-Publishing.md)
